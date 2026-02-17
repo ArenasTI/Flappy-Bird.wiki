@@ -1,4 +1,4 @@
-# Bienvenido al Proyecto Aerial-Glide
+# Bienvenido al Proyecto Flappy-Bird
 
 Este es el punto de partida de la documentación del proyecto.
 
